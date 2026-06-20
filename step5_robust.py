@@ -10,7 +10,7 @@ error bar for the claim.
 
 Outputs: two figures (horizon vs correlation; evolved-minus-Storkey gain vs
 correlation) and a checkpointed .npz with every per-seed horizon and every evolved
-rule's coefficients (so you can see how the optimum shifts with correlation).
+rule's coefficient.
 
 """
 from __future__ import annotations
